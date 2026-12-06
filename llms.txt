@@ -15,8 +15,8 @@ Authenticate: nodus login. Python clients reuse the saved login. Use the authent
 - [Connection page](https://nodus-compute.ai/connect/): Copyable setup and an Add to Cursor install link.
 - [MCP configuration](https://nodus-compute.ai/mcp.json): Credential-free local stdio configuration. This file is not a hosted MCP endpoint.
 - [Agent plugins](https://nodus-compute.ai/docs/source/guides/plugins.md): Bundle the seven MCP tools and setup and workload skills for Claude Code, Codex and Cursor.
-- [Setup skill](https://nodus-compute.ai/skills/setup/SKILL.md): Sign in and verify a connection by listing workloads.
-- [Workload skill](https://nodus-compute.ai/skills/workloads/SKILL.md): Preserve authorized budgets and retry keys, observe completion and verify actual results.
+- [Setup skill](https://github.com/nodus-compute/Nodus-sdk-python/blob/main/plugins/nodus/skills/setup/SKILL.md): Sign in and verify a connection by listing workloads.
+- [Workload skill](https://github.com/nodus-compute/Nodus-sdk-python/blob/main/plugins/nodus/skills/workloads/SKILL.md): Preserve authorized budgets and retry keys, observe completion and verify actual results.
 - [MCP tools](https://nodus-compute.ai/docs/source/guides/mcp.md): Configure the local MCP server and use its seven workload tools, including safe retries, pagination, logs and cancellation.
 
 - [Official PyPI package](https://pypi.org/project/nodus-compute/): Install the published SDK and check available releases.
