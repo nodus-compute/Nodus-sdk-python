@@ -286,8 +286,8 @@ Claude Code, Codex and Cursor. Choose one MCP installation method per client.
 
 The same skill files are readable without installation:
 
-- [Setup skill](https://nodus-compute.ai/skills/setup/SKILL.md)
-- [Workload skill](https://nodus-compute.ai/skills/workloads/SKILL.md)
+- [Setup skill](https://github.com/nodus-compute/Nodus-sdk-python/blob/main/plugins/nodus/skills/setup/SKILL.md)
+- [Workload skill](https://github.com/nodus-compute/Nodus-sdk-python/blob/main/plugins/nodus/skills/workloads/SKILL.md)
 
 ## Let your agent help
 
